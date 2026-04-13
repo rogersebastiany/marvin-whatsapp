@@ -1,0 +1,35 @@
+# Binaries
+marvin-whatsapp
+
+# Python
+.venv/
+__pycache__/
+
+# Session databases (contain WhatsApp credentials)
+*.db
+*.db-wal
+*.db-shm
+
+# IPC files (runtime data)
+inbox.jsonl
+inbox_private.jsonl
+outbox.jsonl
+outbox_private.jsonl
+
+# Offset tracking
+.outbox.offset
+.outbox_private.offset
+.inbox_private.offset
+
+# Audio files
+audio/
+audio_private/
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# Claude Code project config
+.claude/
